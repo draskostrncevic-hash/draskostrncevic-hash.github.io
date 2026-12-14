@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 410" fill="none">
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(37)">
+      <path d="M0 0v6" stroke="#9fba96" stroke-width="2"/>
+    </pattern>
+    <pattern id="holes" width="24" height="15" patternUnits="userSpaceOnUse">
+      <rect width="13" height="10" rx="2" y="2" fill="#fbfaf2"/>
+    </pattern>
+    <clipPath id="window"><rect width="307" height="169" rx="5"/></clipPath>
+  </defs>
+  <circle cx="244" cy="200" r="188" fill="#e5ebd9"/>
+  <circle cx="244" cy="200" r="167" stroke="#587567" stroke-dasharray="1 8" stroke-linecap="round" stroke-width="2"/>
+  <path d="M93 53h67m-34-33v66M434 297h56m-28-28v56" stroke="#567567" stroke-width="1.5"/>
+  <circle cx="65" cy="286" r="44" fill="url(#hatch)"/>
+  <g transform="rotate(-10 255 204)">
+    <rect x="67" y="91" width="362" height="237" rx="10" fill="#103e34"/>
+    <path d="M81 105h336v14H81zm0 195h336v14H81z" fill="url(#holes)"/>
+    <g transform="translate(94 125)" clip-path="url(#window)">
+      <path fill="#d2e2c8" d="M0 0h307v169H0z"/>
+      <circle cx="228" cy="66" r="40" fill="#f47751"/>
+      <path d="M-14 104Q48 62 112 101T315 68V186H-14" fill="#78a48a"/>
+      <path d="M-14 106Q82 183 162 105T332 94v92H-14" fill="#276558"/>
+      <path d="M-8 147Q80 100 164 145T330 117v77H-8" fill="#113f36"/>
+      <path d="M29 35h49m-37 10h52m122 101h36m-61 9h44" stroke="#fdfaf2" stroke-linecap="round" stroke-width="2"/>
+    </g>
+  </g>
+  <g transform="translate(290 207) rotate(-9)">
+    <rect x="90" y="-14" width="117" height="31" rx="15" transform="rotate(51)" fill="#103e34" stroke="#f9f8ef" stroke-width="3"/>
+    <circle r="108" fill="#103e34" stroke="#f9f8ef" stroke-width="4"/>
+    <circle r="96" fill="#e0f18c" stroke="#e0f18c" stroke-width="3"/>
+    <circle r="86" stroke="#285347" stroke-width="1.5"/>
+    <circle r="72" stroke="#285347" stroke-width="1.5" stroke-dasharray="1 5"/>
+    <path d="M-31-42h-13v13m75-13h13v13M-31 42h-13V29m75 13h13V29" stroke="#103e34" stroke-width="3"/>
+    <path d="M-14-25L26 0l-40 25z" fill="#103e34" stroke="#103e34" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <path d="M436 32c1 23 11 32 32 34-21 1-31 12-32 33-2-21-12-32-33-33 21-2 31-11 33-34" fill="#e95f3d"/>
+  <circle cx="474" cy="37" r="6" fill="#103e34"/>
+</svg>
